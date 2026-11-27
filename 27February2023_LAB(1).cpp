@@ -202,28 +202,28 @@ void view(){
 
 int main (){
 	
-//	push_head("2602072533", "Grace", 18);
-//	push_head("2602097675", "Viola", 17);
-//	push_head("2602115690", "Tania", 19);
-//	push_head("2602086495", "Sherly", 18);
+//	push_head("2602012345", "Budi", 18);
+//	push_head("2602054321", "Tari", 17);
+//	push_head("2602112233", "Nusa", 19);
+//	push_head("2602055322", "Tara", 18);
 
-	push_mid("2602072533", "Grace", 18);
-	push_mid("2602097675", "Viola", 17);
-	push_mid("2602115690", "Tania", 19);
-	push_mid("2602086495", "Sherly", 18);
+	push_mid("2602012345", "Budi", 18);
+	push_mid("2602054321", "Tari", 17);
+	push_mid("2602112233", "Nusa", 19);
+	push_mid("2602055322", "Tara", 18);
 
-//	push_tail("2602072533", "Grace", 18);
-//	push_tail("2602097675", "Viola", 17);
-//	push_tail("2602115690", "Tania", 19);
-//	push_tail("2602086495", "Sherly", 18);
+//	push_tail("2602012345", "Budi", 18);
+//	push_tail("2602054321", "Tari", 17);
+//	push_tail("2602112233", "Nusa", 19);
+//	push_tail("2602055322", "Tara", 18);
 
 //	view();
 //	pop_head();
 //	pop_tail();
-//	pop_mid("2602097675");
+//	pop_mid("2602012345");
 	view();
 
-	search("2602097675");
+	search("2602112233");
 	
 	return 0;
 }
